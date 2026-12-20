@@ -26,7 +26,7 @@ print(list_2)
 # print(tuple_2)
 
 # Sets
-cs_courses = {'History', 'Math', 'Physics', 'CompSci'}
+cs_courses = {'History', 'Math', 'Physics', 'CompSci','Math'}
 
 print(cs_courses)
 

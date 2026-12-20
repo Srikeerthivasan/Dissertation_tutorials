@@ -16,8 +16,8 @@ nums = [1,2,3,4,5]
 #list_1.reverse()
 #list_1.sort(reverse=True)
 #sorted_list1 = sorted(list_1)
-list_str = ', '.join(list_1)
-new_list = list_str.split(', ')
+#list_str = ', '.join(list_1)
+#new_list = list_str.split(', ')
 
 #for item in list_1:
 #    print(item)
@@ -26,14 +26,24 @@ new_list = list_str.split(', ')
 #    print(index, item)
 
 #print(popped)
-print(list_str)
-print(new_list)
+#print(list_str)
+#print(new_list)
 #print(list_1.index('CompSci'))
 #print('CompSci' in list_1)
 #print(sorted_list1)
 #print(min(nums))
 #print(max(nums))
 #print(sum(nums))
+
+# Sets
+cs_courses = {'History', 'Math', 'Physics', 'CompSci'}
+art_courses = {'History', 'Math', 'Art', 'Design'}
+
+#print(cs_courses.intersection(art_courses))
+#print(cs_courses.difference(art_courses))
+print(cs_courses.union(art_courses))
+
+#print(cs_courses)
 
 
 # Empty Lists
