@@ -1,5 +1,5 @@
 
-# Number of days per month. First value placeholder for indexing purposes.
+# # Number of days per month. First value placeholder for indexing purposes.
 month_days = [0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
 
@@ -22,4 +22,23 @@ def days_in_month(year, month):
 
     return month_days[month]
 
-print(days_in_month(2017, 2))
+#print(days_in_month(2017, 3))
+print(days_in_month(2020, 2))
+
+# def hello_fnc(greeting, name='You'):
+#     return '{}, {}!'.format(greeting, name)
+
+
+# print(hello_fnc('Hi', name='Papu'))
+
+# def student_info(*args, **kwargs):
+#     print(args)
+#     print(kwargs)
+
+
+# courses = ['Math', 'Science']
+# info = {'name': 'John', 'age': 20}
+
+# #student_info('Math', 'Science', name='John', age=20)
+# #student_info(courses, info)
+# student_info(*courses, **info)
